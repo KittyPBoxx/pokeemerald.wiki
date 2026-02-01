@@ -176,6 +176,11 @@ Total tiles: 8
 
 One common change to apply is triple layer metatiles https://github.com/pret/pokeemerald/wiki/Triple-layer-metatiles#vanilla-behavior this allows for creation of tiles that use all three layers (12 tiles) in each meta tile. After running its python script `triple_layer_converter.py` all the attributes are removed and all tiles get 3 layers.
 
+The command to run will look something like this:
+```
+python3 triple_layer_converter.py --tsroot ../../data/tilesets/
+```
+
 After Triple layer meta tiles: 
 
 | Index         | BG0 (Windows/UI) | BG1 (top) | BG2 (middle) | BG3 (bottom) | Attribute |
