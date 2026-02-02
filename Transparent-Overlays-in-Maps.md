@@ -227,12 +227,11 @@ https://github.com/KittyPBoxx/pokeemerald/tree/alpha-blended-top-layer-maps/tool
 
 Here are example usages of the scripts:
 
-`python apply_metatile_layers.py --tsroot ../../data/tilesets`
-
-`python apply_metatile_layers.py --tsroot ../../data/tilesets --csv metatile_layers.csv`
+`python restore_tile_attributes.py --tsroot ../../data/tilesets/`
 
 `python export_metatile_layers.py --tsroot ../../data/tilesets/`
 
+`python apply_metatile_layers.py --tsroot ../../data/tilesets --csv metatile_layers.csv`
 
 
 Mapping from `restore_tile_attributes.py`
