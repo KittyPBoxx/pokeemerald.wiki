@@ -440,16 +440,45 @@ These structs will be auto populated from the json in your map.json files e.g
 - Elevation 1 now maps (priority 3, subsprite table 0), player rendered under all middle tiles. 
 - Elevation 2 now maps (priority 3, subsprite table 4), players body will be rendered under middle tiles, players head will be rendered above
 
-# Porymap
+# Porymap 6.4.0+
 
-As far as I know, porymap scrips don't yet a;;pw you to access abitrary map json. But we also don't want to have to write all that json by hand or to have to boot into the game to get an idea of how it will look. 
+As of porymap 6.4.0 extensions now have access to edit files. This means the custom data can be added to the map data automatically and all managed through a single extension
+
+### 1 - Installing the porymap extension
+
+<img width="881" height="600" alt="porymap" src="https://github.com/user-attachments/assets/1befe5ae-4447-4aaa-bd12-a8220a8d5c27" />
+
+`tools/porymapScripts/showOverlays_6_4_0.js` is a porymap extension that you can load from `Options > Custom Scripts > Load Script...`. Once loaded you will find two extra options in the 'Tools' dropdown. 
+
+| Option             | Usage   |
+| -------------------| --------|
+| Toggle Lighting Paint Mode| This controls whether drawing a tile will draw a regular map tile, or an overlay map tile |
+| Toggle Lighting    | This toggles whether the overlay is displayed |
+
+This tool does not simulate in-game transparency, just loads a semi transparent overlay over the map. 
+
+To use this simply:
+
+- Make sure the option is on in the menu
+- Select the pencil tool in the top bar
+- Select a tile that has a top layer
+- Draw that tile on the map (the same way you would edit tiles regularly) 
+
+Instead of changing the tile, a transparent overlay tile will be drawn and the map.json will automatically be update.
+
+To erase an overlay tile, just select any tile that doesn't have a top layer and draw over the overlay tile. 
+
+
+# Porymap < 6.4.0 (Legacy)
+
+The older versions of porymap did not have access to edit files directly. The process is still fairly simple but you will have to go through several extra steps.
 To simplify the process I've made a couple of things to help:
 
 ### 1 - Seeing overlay tiles in porymap
 
 <img width="881" height="600" alt="porymap" src="https://github.com/user-attachments/assets/1befe5ae-4447-4aaa-bd12-a8220a8d5c27" />
 
-`tools/porymapScripts/showOverlays.js` is a porymap extension that you can load from `Options > Custom Scripts > Load Script...`. Once loaded you will find two extra options in the 'Tools' dropdown. 
+`tools/porymapScripts/showOverlays_6_1_0.js` is a porymap extension that you can load from `Options > Custom Scripts > Load Script...`. Once loaded you will find two extra options in the 'Tools' dropdown. 
 
 | Option             | Usage   |
 | -------------------| --------|
