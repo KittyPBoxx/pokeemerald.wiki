@@ -446,7 +446,8 @@ As of porymap 6.4.0 extensions now have access to edit files. This means the cus
 
 ### 1 - Installing the porymap extension
 
-<img width="881" height="600" alt="porymap" src="https://github.com/user-attachments/assets/1befe5ae-4447-4aaa-bd12-a8220a8d5c27" />
+<img width="1197" height="827" alt="NewPorymap" src="https://github.com/user-attachments/assets/a2e30e1c-fea8-4cfd-8a58-e97030e1a1d5" />
+aa-bd12-a8220a8d5c27" />
 
 `tools/porymapScripts/showOverlays_6_4_0.js` is a porymap extension that you can load from `Options > Custom Scripts > Load Script...`. Once loaded you will find two extra options in the 'Tools' dropdown. 
 
