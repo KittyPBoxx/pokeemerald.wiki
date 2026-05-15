@@ -439,6 +439,14 @@ These structs will be auto populated from the json in your map.json files e.g
 - Elevation 1 now maps (priority 3, subsprite table 0), player rendered under all middle tiles. 
 - Elevation 2 now maps (priority 3, subsprite table 4), players body will be rendered under middle tiles, players head will be rendered above
 
+# Route Connections
+
+When a map is loaded across a route connector it will not load in overlay tiles from that map (in the same way object events across a route connection are not loaded until you enter the map). If you need an overlay that spans across a route connection then you either need to use triple layer tiles with a transparent top layer (rather than overlay tiles). Or have overlay tiles outside the map boundary. In this example the Little Route overlay tiles extend into Route 101. Route 101 would also need its tiles extending into Little Route 
+
+<img width="1145" height="695" alt="offset_overlayy" src="https://github.com/user-attachments/assets/a98458b8-646f-4d3f-8dfe-3af9f101e07a" />
+
+NB: the restrictions in porymap extensions mean that you can't draw overlay tiles over a map boundary. However you can draw within the map then use the shortcuts to shift the overlays outside a boundary.
+
 # Porymap 6.4.0+
 
 As of porymap 6.4.0 extensions now have access to edit files. This means the custom data can be added to the map data automatically and all managed through a single extension
